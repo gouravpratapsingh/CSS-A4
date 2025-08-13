@@ -1,0 +1,28 @@
+.section3{
+  margin-top: 30px;
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 25px;
+  background-color: aquamarine;
+
+}
+.box-container{
+  display: flex;
+}
+
+.box{
+  padding: 10px;
+  border: 2px solid green;
+  border-radius: 15px;
+  width: 370;
+  margin: 10px;
+  background-color: aqua;
+}
+.box1{
+  background-color: aqua;
+  border: 2px solid green;
+  border-radius: 15px;
+  padding: 10px;
+  width: 370px;
+  margin-left: 550px;
+}
